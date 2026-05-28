@@ -1,0 +1,475 @@
+{
+  "projects": [
+    {
+      "name": "projects/16250819576043688",
+      "title": "SpendSense Premium UI Redesign",
+      "visibility": "PRIVATE",
+      "createTime": "2026-05-28T14:29:20.742906Z",
+      "updateTime": "2026-05-28T15:48:46.687699Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/16250819576043688/files/2a596d2edd4941c8b4415a25a6933982",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugHyAiFREJNCcjrLepVz1AQFPkKtZB1uYg-Wepsn5k1UyoPDVykRxwgjuGPbvZXTr1UwvCC9hwK_ZWp_CCb2j0NPBK2KY7Ds_eZ725g5bxCGW6nTVtrTmymE9L0E3xNTgJqtKuz0JHNOh2hCcrSY1Vod4ogoSDQHHoVku8onC4Vm8B9Aoh8igCWaSzk1CqX8Hfmbz8-w7jKWmq7U9sV82kEBeSyPbbKnPOe-DpC2UQ1or4ZYQWW8P4u"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#6c63ff",
+        "headlineFont": "INTER",
+        "bodyFont": "INTER",
+        "labelFont": "INTER",
+        "namedColors": {
+          "background": "#f9f9fc",
+          "error": "#ba1a1a",
+          "error_container": "#ffdad6",
+          "inverse_on_surface": "#f0f0f3",
+          "inverse_primary": "#c4c0ff",
+          "inverse_surface": "#2f3133",
+          "on_background": "#1a1c1e",
+          "on_error": "#ffffff",
+          "on_error_container": "#93000a",
+          "on_primary": "#ffffff",
+          "on_primary_container": "#fffbff",
+          "on_primary_fixed": "#100069",
+          "on_primary_fixed_variant": "#3622ca",
+          "on_secondary": "#ffffff",
+          "on_secondary_container": "#007059",
+          "on_secondary_fixed": "#002118",
+          "on_secondary_fixed_variant": "#00513f",
+          "on_surface": "#1a1c1e",
+          "on_surface_variant": "#464555",
+          "on_tertiary": "#ffffff",
+          "on_tertiary_container": "#fffbff",
+          "on_tertiary_fixed": "#410004",
+          "on_tertiary_fixed_variant": "#930015",
+          "outline": "#777587",
+          "outline_variant": "#c7c4d8",
+          "primary": "#4d41df",
+          "primary_container": "#675df9",
+          "primary_fixed": "#e3dfff",
+          "primary_fixed_dim": "#c4c0ff",
+          "secondary": "#006b55",
+          "secondary_container": "#51f9cd",
+          "secondary_fixed": "#55fcd0",
+          "secondary_fixed_dim": "#28dfb5",
+          "surface": "#f9f9fc",
+          "surface_bright": "#f9f9fc",
+          "surface_container": "#eeeef0",
+          "surface_container_high": "#e8e8ea",
+          "surface_container_highest": "#e2e2e5",
+          "surface_container_low": "#f3f3f6",
+          "surface_container_lowest": "#ffffff",
+          "surface_dim": "#dadadc",
+          "surface_tint": "#4f44e2",
+          "surface_variant": "#e2e2e5",
+          "tertiary": "#b51925",
+          "tertiary_container": "#d8363a",
+          "tertiary_fixed": "#ffdad7",
+          "tertiary_fixed_dim": "#ffb3ae"
+        },
+        "designMd": "---\nname: SpendSense\ncolors:\n  surface: '#f9f9fc'\n  surface-dim: '#dadadc'\n  surface-bright: '#f9f9fc'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#f3f3f6'\n  surface-container: '#eeeef0'\n  surface-container-high: '#e8e8ea'\n  surface-container-highest: '#e2e2e5'\n  on-surface: '#1a1c1e'\n  on-surface-variant: '#464555'\n  inverse-surface: '#2f3133'\n  inverse-on-surface: '#f0f0f3'\n  outline: '#777587'\n  outline-variant: '#c7c4d8'\n  surface-tint: '#4f44e2'\n  primary: '#4d41df'\n  on-primary: '#ffffff'\n  primary-container: '#675df9'\n  on-primary-container: '#fffbff'\n  inverse-primary: '#c4c0ff'\n  secondary: '#006b55'\n  on-secondary: '#ffffff'\n  secondary-container: '#51f9cd'\n  on-secondary-container: '#007059'\n  tertiary: '#b51925'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#d8363a'\n  on-tertiary-container: '#fffbff'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#e3dfff'\n  primary-fixed-dim: '#c4c0ff'\n  on-primary-fixed: '#100069'\n  on-primary-fixed-variant: '#3622ca'\n  secondary-fixed: '#55fcd0'\n  secondary-fixed-dim: '#28dfb5'\n  on-secondary-fixed: '#002118'\n  on-secondary-fixed-variant: '#00513f'\n  tertiary-fixed: '#ffdad7'\n  tertiary-fixed-dim: '#ffb3ae'\n  on-tertiary-fixed: '#410004'\n  on-tertiary-fixed-variant: '#930015'\n  background: '#f9f9fc'\n  on-background: '#1a1c1e'\n  surface-variant: '#e2e2e5'\ntypography:\n  display-lg:\n    fontFamily: Inter\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 48px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Inter\n    fontSize: 32px\n    fontWeight: '700'\n    lineHeight: 40px\n    letterSpacing: -0.02em\n  headline-lg-mobile:\n    fontFamily: Inter\n    fontSize: 24px\n    fontWeight: '700'\n    lineHeight: 32px\n  headline-md:\n    fontFamily: Inter\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  title-lg:\n    fontFamily: Inter\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  body-md:\n    fontFamily: Inter\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  label-md:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  label-sm:\n    fontFamily: Inter\n    fontSize: 11px\n    fontWeight: '500'\n    lineHeight: 16px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 4px\n  xs: 4px\n  sm: 8px\n  md: 16px\n  lg: 24px\n  xl: 32px\n  2xl: 48px\n  gutter: 16px\n  margin-mobile: 20px\n  margin-desktop: 40px\n---\n\n## Brand & Style\n\nThe design system is engineered to project a sense of \"Financial Confidence.\" It bridges the gap between traditional banking reliability and the agility of modern fintech. The brand personality is sophisticated yet approachable, utilizing high-end typography and generous whitespace to create a \"premium digital wallet\" experience.\n\nThe visual style is **Corporate / Modern** with a **Tactile** edge. It avoids the coldness of utility-only apps by using soft shadows, organic curves, and subtle motion. The interface should feel like a physical, high-quality leather card holder translated into a digital medium—structured, smooth, and valuable. \n- **Emotional Response:** Empathetic, secure, organized, and empowering.\n- **Target Audience:** High-earning millennials and Gen Z professionals who value efficiency and aesthetic clarity in their financial management.\n\n## Colors\n\nThe palette is anchored by a vibrant, \"Electric Purple\" primary color that signifies innovation and growth. This is balanced by a \"Mint Success\" green for positive financial trends. \n\n### Color Application\n- **Primary (#6C63FF):** Used for key actions, active states, and brand moments.\n- **Success (#00D4AA):** Reserved for income, positive balances, and completed goals.\n- **Error (#FF5252):** High-visibility red for over-budget alerts and negative transactions.\n- **Surface Strategy:** In Light Mode, use subtle blue-tinted greys for backgrounds to reduce eye strain. In Dark Mode, use deep charcoal (`#1A1C1E`) for surfaces to maintain depth without pure-black harshness. Use \"Surface Variant\" for container backgrounds to distinguish between the base canvas and interactive elements.\n\n## Typography\n\nThis design system utilizes **Inter** exclusively to ensure maximum legibility for dense financial data. The hierarchy is \"top-heavy,\" meaning headings are bold and distinctive to allow for quick scanning of account names and totals.\n\n- **Numerics:** Use tabular lining for amounts in lists (like transaction rows) to ensure decimal points align vertically.\n- **Weights:** Use `700` (Bold) for primary headers, `600` (Semi-bold) for card titles, and `400` (Regular) for descriptions.\n- **Caps:** Labels (label-md) should be used in All-Caps with the defined `0.05em` letter spacing for section headers or small metadata.\n\n## Layout & Spacing\n\nThe system follows a strict **8px grid** (with a 4px sub-grid for icons and small internal padding). \n\n### Grid & Margins\n- **Mobile:** 4-column fluid grid. 20px outside margins. 16px gutters.\n- **Desktop:** 12-column fixed grid (max-width: 1200px). 40px margins.\n- **Philosophy:** \"Generous Padding.\" No element should feel crowded. Dashboards should utilize `32px` (xl) spacing between major sections to emphasize clarity and ease of use.\n- **Safe Areas:** Ensure the bottom floating navigation bar accounts for the home indicator on mobile devices, adding an additional `16px` of bottom padding.\n\n## Elevation & Depth\n\nThis design system uses **Tonal Layers** combined with **Ambient Shadows** to create a structured hierarchy. Depth is a signal of importance and interactivity.\n\n- **Level 0 (Background):** Lowest tier. Flat. Use `background_light` or `background_dark`.\n- **Level 1 (Cards/Containers):** Raised slightly. Use a very soft, diffused shadow: `0px 4px 20px rgba(0, 0, 0, 0.05)`.\n- **Level 2 (Active/Floating):** Highest tier (e.g., Floating Bottom Bar, Modals). Use a more pronounced shadow: `0px 10px 32px rgba(0, 0, 0, 0.12)`.\n- **Dark Mode Depth:** Shadows should be used sparingly in dark mode. Instead, use \"Linear-to-Transparent\" subtle borders (1px) with a lighter charcoal tint to define edges.\n\n## Shapes\n\nThe shape language is purposefully **Rounded** to feel modern and friendly. \n- **Standard UI (Buttons, Inputs):** 0.5rem (8px).\n- **Cards/Containers:** 1.5rem (24px) for the primary dashboard cards to create a distinctive, premium look.\n- **Chips/Badges:** Pill-shaped (fully rounded) to contrast against the more structured rectangular elements.\n- **Interactive States:** When an element is pressed, it should not change shape, but rather scale down slightly (98%) to provide tactile feedback.\n\n## Components\n\n### Buttons\n- **Primary:** Solid `#6C63FF` with white text. 16px vertical padding.\n- **Secondary:** Soft tint (`primary_color_hex` at 10% opacity) with purple text. No border.\n- **Ghost:** No background or border. Purple text. Used for \"Cancel\" or less frequent actions.\n\n### Cards & Transactions\n- **Premium Cards:** 24px corner radius. Include a subtle mesh gradient background for \"Total Balance\" cards to elevate the visual interest.\n- **Transaction Rows:** 56px height. Icon badges should be 40x40px with a 12px corner radius. Color-code the amount text: Green for credits, Neutral for debits.\n\n### Inputs & Filters\n- **Input Fields:** 1px border (`#E0E0E0`). On focus, border becomes 2px `#6C63FF`. Labels should float or stay above the field in `label-md` style.\n- **Filter Chips:** Pill-shaped. Inactive: Grey background, dark text. Active: Purple background, white text.\n\n### Navigation\n- **Floating Tab Bar:** A \"semi-floating\" container with a 24px corner radius, centered at the bottom of the screen with 16px side margins. Use a high-blur backdrop filter (Glassmorphism) to allow content to scroll behind it.",
+        "colorVariant": "FIDELITY",
+        "overridePrimaryColor": "#6c63ff",
+        "overrideSecondaryColor": "#00d4aa",
+        "overrideTertiaryColor": "#ff5252",
+        "overrideNeutralColor": "#1a1c1e",
+        "spacingScale": 2,
+        "typography": {
+          "body-lg": {
+            "fontFamily": "Inter",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          },
+          "body-md": {
+            "fontFamily": "Inter",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20px"
+          },
+          "display-lg": {
+            "fontFamily": "Inter",
+            "fontSize": "40px",
+            "fontWeight": "700",
+            "lineHeight": "48px",
+            "letterSpacing": "-0.02em"
+          },
+          "headline-lg": {
+            "fontFamily": "Inter",
+            "fontSize": "32px",
+            "fontWeight": "700",
+            "lineHeight": "40px",
+            "letterSpacing": "-0.02em"
+          },
+          "headline-lg-mobile": {
+            "fontFamily": "Inter",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "lineHeight": "32px"
+          },
+          "headline-md": {
+            "fontFamily": "Inter",
+            "fontSize": "24px",
+            "fontWeight": "600",
+            "lineHeight": "32px"
+          },
+          "label-md": {
+            "fontFamily": "Inter",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "0.05em"
+          },
+          "label-sm": {
+            "fontFamily": "Inter",
+            "fontSize": "11px",
+            "fontWeight": "500",
+            "lineHeight": "16px"
+          },
+          "title-lg": {
+            "fontFamily": "Inter",
+            "fontSize": "20px",
+            "fontWeight": "600",
+            "lineHeight": "28px"
+          }
+        },
+        "spacing": {
+          "2xl": "48px",
+          "base": "4px",
+          "gutter": "16px",
+          "lg": "24px",
+          "margin-desktop": "40px",
+          "margin-mobile": "20px",
+          "md": "16px",
+          "sm": "8px",
+          "xl": "32px",
+          "xs": "4px"
+        },
+        "headlineFontFamily": "Inter",
+        "bodyFontFamily": "Inter",
+        "labelFontFamily": "Inter"
+      },
+      "screenInstances": [
+        {
+          "id": "00cc543e25b0467f8600e1a34fa7987b",
+          "sourceScreen": "projects/16250819576043688/screens/00cc543e25b0467f8600e1a34fa7987b",
+          "x": 1478,
+          "y": 2000,
+          "width": 390,
+          "height": 1531,
+          "hidden": true
+        },
+        {
+          "id": "07bbf67f896e40c0a9316f9f22ebce41",
+          "sourceScreen": "projects/16250819576043688/screens/07bbf67f896e40c0a9316f9f22ebce41",
+          "x": 1932,
+          "y": 2000,
+          "width": 390,
+          "height": 2503,
+          "hidden": true
+        },
+        {
+          "id": "0f333cf01d504616b20007dc7dbddb7e",
+          "sourceScreen": "projects/16250819576043688/screens/0f333cf01d504616b20007dc7dbddb7e",
+          "x": 5564,
+          "width": 390,
+          "height": 1030
+        },
+        {
+          "id": "1f27acffaaa442a0bdda1365431fc64d",
+          "sourceScreen": "projects/16250819576043688/screens/1f27acffaaa442a0bdda1365431fc64d",
+          "x": 7042,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "21825769a0da4ea19fa3c1a9318ff638",
+          "sourceScreen": "projects/16250819576043688/screens/21825769a0da4ea19fa3c1a9318ff638",
+          "x": 1478,
+          "y": 6729,
+          "width": 390,
+          "height": 1254
+        },
+        {
+          "id": "2382db339d0b4500b637341e629b1c5b",
+          "sourceScreen": "projects/16250819576043688/screens/2382db339d0b4500b637341e629b1c5b",
+          "x": 1932,
+          "y": 4759,
+          "width": 390,
+          "height": 1373,
+          "hidden": true
+        },
+        {
+          "id": "3c9c38068c13438ca42cb45bd3666879",
+          "sourceScreen": "projects/16250819576043688/screens/3c9c38068c13438ca42cb45bd3666879",
+          "x": 4202,
+          "y": 6729,
+          "width": 390,
+          "height": 1155
+        },
+        {
+          "id": "3e65a5af943d47b4885516008b631c1e",
+          "sourceScreen": "projects/16250819576043688/screens/3e65a5af943d47b4885516008b631c1e",
+          "x": 8858,
+          "width": 390,
+          "height": 1522
+        },
+        {
+          "id": "4576cd82aa5b45b693a5b5ca2484d210",
+          "sourceScreen": "projects/16250819576043688/screens/4576cd82aa5b45b693a5b5ca2484d210",
+          "x": 5110,
+          "y": 6729,
+          "width": 390,
+          "height": 1127
+        },
+        {
+          "id": "47bb297a7b294474af743cb4ab49195d",
+          "sourceScreen": "projects/16250819576043688/screens/47bb297a7b294474af743cb4ab49195d",
+          "x": 2840,
+          "width": 390,
+          "height": 849
+        },
+        {
+          "id": "481da15446de476aa5a47fa546ba8f17",
+          "sourceScreen": "projects/16250819576043688/screens/481da15446de476aa5a47fa546ba8f17",
+          "x": 5110,
+          "width": 390,
+          "height": 1031
+        },
+        {
+          "id": "4e16eea5771943e4b4e7e5af06b32b7e",
+          "sourceScreen": "projects/16250819576043688/screens/4e16eea5771943e4b4e7e5af06b32b7e",
+          "x": 8404,
+          "width": 390,
+          "height": 1063
+        },
+        {
+          "id": "5567fbe0a5a84b189ee42c879961b5b8",
+          "sourceScreen": "projects/16250819576043688/screens/5567fbe0a5a84b189ee42c879961b5b8",
+          "x": 4656,
+          "y": 6729,
+          "width": 390,
+          "height": 1090
+        },
+        {
+          "id": "697f6e8a0872454fa87dd2abf408e843",
+          "sourceScreen": "projects/16250819576043688/screens/697f6e8a0872454fa87dd2abf408e843",
+          "x": 7950,
+          "width": 390,
+          "height": 1438
+        },
+        {
+          "id": "69c2daa110c84aa486fb332cb4df4376",
+          "sourceScreen": "projects/16250819576043688/screens/69c2daa110c84aa486fb332cb4df4376",
+          "x": 1024,
+          "width": 390,
+          "height": 1043
+        },
+        {
+          "id": "74b820b66dd744ae955c66441f9da57d",
+          "sourceScreen": "projects/16250819576043688/screens/74b820b66dd744ae955c66441f9da57d",
+          "x": 1932,
+          "y": 6729,
+          "width": 390,
+          "height": 785
+        },
+        {
+          "id": "79a228bc73fb4c9ba69d604866338ae6",
+          "sourceScreen": "projects/16250819576043688/screens/79a228bc73fb4c9ba69d604866338ae6",
+          "x": 3294,
+          "width": 390,
+          "height": 1018
+        },
+        {
+          "id": "7baa2dedc9444f39bc60518c6b8c4c76",
+          "sourceScreen": "projects/16250819576043688/screens/7baa2dedc9444f39bc60518c6b8c4c76",
+          "x": 1024,
+          "y": 2000,
+          "width": 390,
+          "height": 1689,
+          "hidden": true
+        },
+        {
+          "id": "8b802f7374bc40879e3f8fdc56abcc62",
+          "sourceScreen": "projects/16250819576043688/screens/8b802f7374bc40879e3f8fdc56abcc62",
+          "x": 7496,
+          "width": 390,
+          "height": 886
+        },
+        {
+          "id": "978a64a016e84b7492e982a677f58ebd",
+          "sourceScreen": "projects/16250819576043688/screens/978a64a016e84b7492e982a677f58ebd",
+          "x": 2386,
+          "y": 6720,
+          "width": 390,
+          "height": 920
+        },
+        {
+          "id": "99c19e919ccb43bf9e0f707fe00a7fed",
+          "sourceScreen": "projects/16250819576043688/screens/99c19e919ccb43bf9e0f707fe00a7fed",
+          "x": 4656,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "a1b2fd6d5ac94bb0904b43b755a2126b",
+          "sourceScreen": "projects/16250819576043688/screens/a1b2fd6d5ac94bb0904b43b755a2126b",
+          "x": 2386,
+          "y": 2000,
+          "width": 390,
+          "height": 2216,
+          "hidden": true
+        },
+        {
+          "id": "a5bfb5c94caa4ac286cbfa3be5ce1540",
+          "sourceScreen": "projects/16250819576043688/screens/a5bfb5c94caa4ac286cbfa3be5ce1540",
+          "x": 2386,
+          "y": 4759,
+          "width": 390,
+          "height": 921,
+          "hidden": true
+        },
+        {
+          "id": "a795bfa925814f73b18b8f6b357353a6",
+          "sourceScreen": "projects/16250819576043688/screens/a795bfa925814f73b18b8f6b357353a6",
+          "x": 1024,
+          "y": 6729,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "acd3f14e6395432b85f0f11f1248e91a",
+          "sourceScreen": "projects/16250819576043688/screens/acd3f14e6395432b85f0f11f1248e91a",
+          "x": 5564,
+          "y": 6729,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "assets-80e71831e71b47f98a338f2e9af63466-1779979248841",
+          "x": 6018,
+          "width": 960,
+          "height": 540,
+          "hidden": true,
+          "sourceAsset": "assets/80e71831e71b47f98a338f2e9af63466",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "assets-8ca43a3d96a44feb9a23bdef2d74268f-1779979002337",
+          "y": 2000,
+          "width": 960,
+          "height": 540,
+          "hidden": true,
+          "sourceAsset": "assets/8ca43a3d96a44feb9a23bdef2d74268f",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "assets-b6c47aa629764eff9802a38a841a52ef-1779978579873",
+          "width": 960,
+          "height": 540,
+          "sourceAsset": "assets/b6c47aa629764eff9802a38a841a52ef",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "assets-e97dcb7749fd44c98a16b751c9798f12-1779981461819",
+          "y": 6375,
+          "width": 960,
+          "height": 540,
+          "sourceAsset": "assets/e97dcb7749fd44c98a16b751c9798f12",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "assets-fc8d3d0ea59f422cb4161a918b743dda-1779978724033",
+          "y": 2000,
+          "width": 960,
+          "height": 540,
+          "hidden": true,
+          "sourceAsset": "assets/fc8d3d0ea59f422cb4161a918b743dda",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "c031dc4642f24d43a16156a898a291e3",
+          "sourceScreen": "projects/16250819576043688/screens/c031dc4642f24d43a16156a898a291e3",
+          "x": 4202,
+          "width": 390,
+          "height": 1395
+        },
+        {
+          "id": "c6f9dc81de114f3a871de0cb6b9f57ea",
+          "sourceScreen": "projects/16250819576043688/screens/c6f9dc81de114f3a871de0cb6b9f57ea",
+          "x": 2386,
+          "width": 390,
+          "height": 1174
+        },
+        {
+          "id": "cfe3a0f359ac44b1818827337e30d6cb",
+          "sourceScreen": "projects/16250819576043688/screens/cfe3a0f359ac44b1818827337e30d6cb",
+          "x": 2840,
+          "y": 4759,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "dc9cd7fc488f46f1b34c5e7a1da98164",
+          "sourceScreen": "projects/16250819576043688/screens/dc9cd7fc488f46f1b34c5e7a1da98164",
+          "x": 1024,
+          "y": 4759,
+          "width": 390,
+          "height": 1714,
+          "hidden": true
+        },
+        {
+          "id": "e380102c56064c189b36bffdc56ee4c2",
+          "sourceScreen": "projects/16250819576043688/screens/e380102c56064c189b36bffdc56ee4c2",
+          "x": 2840,
+          "y": 6729,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "e3a3893bf3cd4062b9c632f2ae29d6ef",
+          "sourceScreen": "projects/16250819576043688/screens/e3a3893bf3cd4062b9c632f2ae29d6ef",
+          "x": 1932,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "e59855e1f09542ff96d3fca0bb6844ec",
+          "sourceScreen": "projects/16250819576043688/screens/e59855e1f09542ff96d3fca0bb6844ec",
+          "x": 1478,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "eab9a3708c7a46dd831a5b473f2f0298",
+          "sourceScreen": "projects/16250819576043688/screens/eab9a3708c7a46dd831a5b473f2f0298",
+          "x": 3748,
+          "y": 6729,
+          "width": 390,
+          "height": 1670
+        },
+        {
+          "id": "f1e035d3848f4844b6cd45d49f7c2a83",
+          "sourceScreen": "projects/16250819576043688/screens/f1e035d3848f4844b6cd45d49f7c2a83",
+          "x": 3294,
+          "y": 6729,
+          "width": 390,
+          "height": 1740
+        },
+        {
+          "id": "f7f65f0e6183428a9bc57e553ad52197",
+          "sourceScreen": "projects/16250819576043688/screens/f7f65f0e6183428a9bc57e553ad52197",
+          "x": 3748,
+          "width": 390,
+          "height": 1744
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    }
+  ]
+}
